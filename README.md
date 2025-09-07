@@ -26,6 +26,11 @@ I’m not here to chase trends. I’m here to build with clarity, curiosity, and
 
 > 🗣️ “Coincidences don’t exist. I found .NET because it was looking for me.”
 
+## 📂 Featured Projects
+
+- [Roadmap103b.Stage1](https://github.com/changmarin/Roadmap103b.Stage1)  
+  Modular C# console app template with validated input, exception handling, and dotnet-script automation.
+
 ## 🌐 Connect with Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/changmarin)
